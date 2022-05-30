@@ -1,5 +1,5 @@
-## Welcome to the Aeyrelia wiki!
+# Welcome to the Aeyrelia wiki!
 
-#### A wiki containing all info about the Aeyrelia galaxy 
+###  A wiki containing all info about the Aeyrelia galaxy 
 
 (created by David Murdock)
