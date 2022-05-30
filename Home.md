@@ -2,4 +2,3 @@
 
 ###  A wiki containing all info about the Aeyrelia galaxy 
 
-(created by David Murdock)
